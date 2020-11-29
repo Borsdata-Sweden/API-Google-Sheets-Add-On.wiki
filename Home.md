@@ -1,1 +1,17 @@
-Welcome to the API-Google-Sheets-Add-On wiki!
+## Installation
+[Check installation page](Installation)
+
+
+## Functions 
+
+[=BD_INSTRUMENTS()](=BD_INSTRUMENTS())  
+[=BD_INSTRUMENTSEARCH()](=BD_INSTRUMENTSEARCH())  
+[=BD_KPI_SUMMARY()](=BD_KPI_SUMMARY())  
+[=BD_STOCKPRICE()](=BD_STOCKPRICE())  
+[=BD_STOCKPRICE_DATE()](=BD_STOCKPRICE_DATE())  
+[=BD_STOCKPRICE_LAST()](=BD_STOCKPRICE_LAST())  
+[=BD_REPORT_QUARTER()](=BD_REPORT_QUARTER())  
+[=BD_REPORT_R12()](=BD_REPORT_R12())  
+[=BD_REPORT_YEAR()](=BD_REPORT_YEAR())  
+[=BD_HISTORY_KPI()](=BD_HISTORY_KPI())  
+[=BD_SCREENER_KPI()](=BD_SCREENER_KPI())   
