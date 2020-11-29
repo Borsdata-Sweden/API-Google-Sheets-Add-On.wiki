@@ -1,4 +1,3 @@
-# Privacy Policy for Google Sheet Add-on
 
 _We collect your information only with your consent;_   
 _We only collect the minimum amount of information that is necessary to operate our software and services;_   
