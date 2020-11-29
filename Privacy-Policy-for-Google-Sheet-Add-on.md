@@ -15,9 +15,10 @@ However you need to be a paying customer on Börsdata.se to get access to the AP
 
 Our services use the Google OAuth 2.0 protocol for authentication without requiring the user to share their login credentials with us.   
 OAuth also allows secure access to the user’s data, as required by the add-ons, and the data resides strictly inside your Google account.  
-We do not store any of your account data on our servers.  
-We have no access to your personal files.     
-The Börsdata add-on purpose is only to give you access to our API data using your uniqe APIKEY.     
+
+* We do not store any of your account data on our servers.  
+* We have no access to your personal files.     
+* The Börsdata add-on purpose is only to give you access to our API data using your uniqe APIKEY.     
 
 As is true of most websites, we gather certain non-personal statistical information automatically and store it in cookies and log files. 
 This information includes internet protocol (IP) addresses, browser version, operating system, date/time stamp, and other interactions with the application. We use this information to analyze trends, to identify potential cases of abuse and to help diagnose technical problems.  
