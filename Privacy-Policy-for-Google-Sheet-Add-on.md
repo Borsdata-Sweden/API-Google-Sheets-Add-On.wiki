@@ -52,5 +52,5 @@ The user is responsible for the risk and should therefore acquire information ab
 Börsdata cannot in any way be held responsible for any investment decisions that result from the financial information on the website. 
 Always do your own Research.
 
-This policy is November 1st, 2020.
+This policy is updated November 29st, 2020.
 
