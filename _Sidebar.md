@@ -1,4 +1,3 @@
-[Home](/)  
 [Installation](Installation)    
 [=BD_INSTRUMENTS()](BD_INSTRUMENTS)  
 [=BD_INSTRUMENT_SEARCH()](BD_INSTRUMENT_SEARCH)  
