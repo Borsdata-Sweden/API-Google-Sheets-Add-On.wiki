@@ -1,5 +1,5 @@
-## Installation
-[Check installation page](Installation)
+## Get-Started
+[Check Get Started page](Get-Started)
 
 
 ## Functions 
