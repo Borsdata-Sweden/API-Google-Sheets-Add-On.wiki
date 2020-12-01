@@ -1,6 +1,6 @@
 # Installation
 
-1. If you dont have the Börsdata Add-on in Google Sheets then go to **Get Add-ons**.  
+1. If you dont have installed the Börsdata Add-on in Google Sheets, then go to **Get Add-ons**.  
 ![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/AddonNew.png)
 
 2. Search for "Börsdata API".   
