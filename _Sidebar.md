@@ -1,4 +1,4 @@
-[Installation](Installation)    
+[Get Started](Get-Started)    
 [=BD_INSTRUMENTS()](BD_INSTRUMENTS)  
 [=BD_INSTRUMENT_SEARCH()](BD_INSTRUMENT_SEARCH)  
 [=BD_KPI_SUMMARY()](BD_KPI_SUMMARY)  
