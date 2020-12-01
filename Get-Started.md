@@ -1,1 +1,50 @@
-# Here is quick info how to get started
+# Installation
+
+1. If you dont have the Börsdata Add-on in Google Sheets then go to "Get Add-ons".  
+![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/AddonNew.png)
+
+2. Search for "Börsdata API".   
+(IMAGE)
+
+3. Select and Install.  
+
+
+# API KEY
+1. When add-on is installed you select "Settings" in the Borsdata API menu.  
+![Menu](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/SettingsButton1.png)  
+
+2. Get your APIKEY from borsdata.se -> MyPage-> API.   
+If you dont have a API KEY - read more here.
+
+3. Enter your API KEY in Settings Sidebar menu.  
+![Sidebar](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Settings1.png)
+ 
+4. Select your prefered language and Press SAVE button.  
+
+# Try your first API function!
+
+Select a Cell and enter  
+**=BD_INSTRUMENTS()**
+
+This should return a list of all instruments and relevant data.
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+
+ 
+
+
+
