@@ -24,9 +24,17 @@ If you dont have a API KEY - read more here.
 # Try your first API function!
 
 Select a Cell and enter  
-**=BD_INSTRUMENTS()**
+**=BD_INSTRUMENTS()**    
 
-This should return a list of all instruments and relevant data.
+![Function](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/function1.png)   
+
+Function is calling API and return a list of all instruments and relevant data.
+![Instruments](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/function2.png)
+
+
+
+
+
 
 
 
