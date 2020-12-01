@@ -35,6 +35,15 @@ Function is calling API and return a list of all instruments and relevant data.
 
 
 
+# More info
+In this Github you have all documentation for the Add-on.  
+[Start page](https://github.com/Borsdata-Sweden/API-Google-Sheets-Add-On)   
+[Functions](https://github.com/Borsdata-Sweden/API-Google-Sheets-Add-On/wiki)   
+
+
+
+
+
 
 
 
