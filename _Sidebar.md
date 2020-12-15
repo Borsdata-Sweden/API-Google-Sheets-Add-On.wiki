@@ -13,3 +13,4 @@
 [Settings Menu](Settings)   
 [Privacy Policy](Privacy-Policy-for-Google-Sheet-Add-on)   
 [Known Issues](Known-Issues)
+[Sharing Sheet](Sharing-Sheet-with-other-users)
