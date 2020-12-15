@@ -25,6 +25,12 @@ Google wants you to upgrade to a G Suite account. There is no option for us to b
 If you're running into this limit, we recommend that you use our [Excel plugin](https://github.com/Borsdata-Sweden/ExcelPlugin) instead.   
 Excel dont have any request limits.  
 
+# Sharing Sheet is not allowed
+This is by design.  
+You cannot share a sheet with other users and give access to the API.
+[read more](Sharing-Sheet-with-other-users)
+
+
 
 
   
