@@ -12,5 +12,5 @@
 [=BD_SCREENER_KPI()](BD_SCREENER_KPI)   
 [Settings Menu](Settings)   
 [Privacy Policy](Privacy-Policy-for-Google-Sheet-Add-on)   
-[Known Issues](Known-Issues)
-[Sharing Sheet](Sharing-Sheet-with-other-users)
+[Known Issues](Known-Issues)   
+[Sharing Sheet](Sharing-Sheet-with-other-users)   
