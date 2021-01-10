@@ -3,11 +3,26 @@
 1. If you dont have installed the Börsdata Add-on in Google Sheets, then go to **Get Add-ons**.  
 ![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/AddonNew.png)
 
-2. Search for "Börsdata API".   
-(IMAGE)
+2. Search for "Börsdata".   
+Press the Addon to start installation.   
+![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Install1.png)  
 
-3. Select and Install.  
 
+3. Press the blue "Install" button. 
+![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Install2.png)  
+
+
+4. Follow the installation process.  
+The Addon needs access to your Sheet.  
+You need to approve that this is Ok.  
+Here is why we need the access.  
+ 
+![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Install3.png)    
+
+Select "Allow" to finish the installation. 
+
+
+***
 
 # API KEY
 1. When add-on is installed you select **Settings** in the Borsdata API menu.  
@@ -33,6 +48,9 @@ Select a Cell and enter
 Function is calling API and return a list of all instruments and relevant data.
 ![Instruments](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/function2.png)
 
+
+Great! 
+Now you are ready.
 
 
 # More info
