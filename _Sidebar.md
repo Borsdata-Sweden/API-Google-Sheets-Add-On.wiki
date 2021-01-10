@@ -10,7 +10,6 @@
 [=BD_REPORT_YEAR()](BD_REPORT_YEAR)  
 [=BD_HISTORY_KPI()](BD_HISTORY_KPI)  
 [=BD_SCREENER_KPI()](BD_SCREENER_KPI)   
-[Settings Menu](Settings)   
-[Privacy Policy](Privacy-Policy-for-Google-Sheet-Add-on)   
+[Settings Menu](Settings)    
 [Known Issues](Known-Issues)   
 [Sharing Sheet](Sharing-Sheet-with-other-users)   
