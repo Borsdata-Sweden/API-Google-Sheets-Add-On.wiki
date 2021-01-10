@@ -1,4 +1,4 @@
-![excel buttons](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/buttons3.png)
+![excel buttons](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/SettingsButton1.png)
 
 # 1. Refresh Sheet
 This button calls Api and reload all data on the active sheet.  
@@ -16,7 +16,7 @@ Please wait until all calls is ready.
 
 # 4. Settings menu
 
-![Settings](https://borsdata.blob.core.windows.net/images/ApiExcelPlugin/Settings1.png)
+![Settings](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/menu1.png)
 
 ## Api Key
 Here you enter your Börsdata API KEY.  
