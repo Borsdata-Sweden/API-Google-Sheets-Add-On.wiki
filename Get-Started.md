@@ -17,7 +17,7 @@ The Addon needs access to your Sheet.
 You need to approve that this is Ok.  
 Here is why we need the access.  
  
-![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Install3.png)    
+![install](https://borsdata.blob.core.windows.net/images/ApiGoogleSheets/Install3b.png)    
 
 Select **Allow** to finish the installation. 
 
