@@ -22,4 +22,16 @@ Set Sheet to **Restricted**.
 When settings is Saved then try to Refresh the Sheet again.  
 You should now get all API data.   
 
+# Warning Sharing is not allowed - Shows but I did not Share Sheet?
+Even if you never share a sheet you can get this warning.
+If this happens you can try to refresh the value that check if the sheet is shared.
+
+1. Set **restricted** to **Anyone with the link** and press **Refresh**.
+2. Then change back to **restricted** and press **Refresh**.
+
+This should update the value and remove the warning.
+
+
+
+
 
