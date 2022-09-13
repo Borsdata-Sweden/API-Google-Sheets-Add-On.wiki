@@ -1,5 +1,5 @@
 ## BD_INSTRUMENTS()
-Get a table of all Instruments with InstId, name and relevant data.
+Get a table of all Nordic Instruments with InstId, name and relevant data.
 
 ## Sample
 ```
