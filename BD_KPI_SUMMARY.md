@@ -1,5 +1,6 @@
 ## BD_KPI_SUMMARY(InstId; ReportType; Fixed)
 Return table of reportdata and Kpis.   
+Return global data if you have access.
 Same data as you get from Borsdata Excel Export.  
 
 Syntax|Description|Required|Type|Sample
