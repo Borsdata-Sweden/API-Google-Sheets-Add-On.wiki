@@ -1,5 +1,6 @@
 ## BD_INSTRUMENT_SEARCH(search; maxcount;)
-Help function to search for Instrument and InstId 
+Help function to search for Instrument and InstId.
+Will search for Global instruments if you have access.
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
