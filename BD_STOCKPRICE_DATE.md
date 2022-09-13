@@ -1,5 +1,5 @@
 # BD_STOCKPRICE_DATE(Date)
-Return stockprice list of all instruments for one specific date.
+Return stockprice list of Nordic instruments for one specific date.
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
