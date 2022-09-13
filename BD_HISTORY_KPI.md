@@ -13,7 +13,7 @@ Standing|Show table as flatt or standing. 0=default|no|number|0, 1
 Here you can see all Historical Kpis that is avaible.  
 https://github.com/Borsdata-Sweden/API/wiki/KPI-History
 
-## Sample
+## Sample Nordic
 ```
 =BD_HISTORY_KPI(97;2;"year";"mean")
 ```
@@ -23,3 +23,9 @@ This will return current and historical P/E for Hennes & Mauritz (97). The PE v
 ```
 This will return current and historical P/E for ABB (3). The PE value is calculated with Rolling 12 month (r12) Report data and use the highest stockprice for one year.
 
+### Sample Global
+Same calls as Nordic
+```
+=BD_HISTORY_KPI(10214;"year";"mean")
+```
+This will return current and historical P/E for APPLE
