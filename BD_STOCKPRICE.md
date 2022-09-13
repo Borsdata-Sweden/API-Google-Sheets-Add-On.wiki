@@ -9,7 +9,7 @@ InsId|Instrument ID|yes|number|97
 StartDate|Oldest date from now|no|String|"2018-01-01"
 EndDate|Closest date  from now|no|String|"2018-02-01"
 
-## Samples
+## Samples Nordic
 ```
 =BD_STOCKPRICE(97)  
 ```
@@ -25,6 +25,17 @@ Cell reference.
 B1 is the number of instrument. 
 A1 and A2 is date. 
 
+```
+=BD_STOCKPRICE(B1;A1;IDAG())
+```
+
+## Samples Global
+```
+=BD_STOCKPRICE(10214)  
+```
+Return Apple
+
+## Get Today date
 ```
 =BD_STOCKPRICE(B1;A1;IDAG())
 ```
