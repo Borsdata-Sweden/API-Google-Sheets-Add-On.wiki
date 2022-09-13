@@ -1,4 +1,4 @@
-## BD_INSTRUMENTS_GLOBAL(RemoveRange)
+## BD_INSTRUMENTS_GLOBAL
 Get a table of all Nordic+Global Instruments with InstId, name and relevant data.
 
 ## Sample
