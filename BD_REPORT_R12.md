@@ -9,7 +9,7 @@ Standing|Show table as flatt or standing.0=default|no|number|0, 1
 Fixed|Return Fixed number of history data.|no|number|1 to 100
 
 
-### Sample
+### Sample Nordic
 ```
 =BD_REPORT_R12(3)
 ```
@@ -23,3 +23,11 @@ Note: Standing is skipped. Uses default value.
 =BD_REPORT_R12(3;1;5)
 ```
 Return Standing table of last 5 reports for ABB. 
+
+
+### Sample Global
+Same calls as Nordic
+```
+=BD_REPORT_R12(10214)
+```
+Return table of all reports for APPLE
