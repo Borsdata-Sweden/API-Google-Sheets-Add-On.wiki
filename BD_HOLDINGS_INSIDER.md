@@ -1,6 +1,7 @@
 
 ## BD_HOLDINGS_INSIDER(InstId)
-> Only Pro+ members
+> Only Pro+ members    
+> Only Nordic instruments
 
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
