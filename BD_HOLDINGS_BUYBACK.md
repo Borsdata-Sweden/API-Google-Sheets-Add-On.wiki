@@ -1,6 +1,8 @@
 
 ## BD_HOLDINGS_BUYBACK(InstId)
 
+> Only Pro+ members
+
 Syntax|Description|Required|Type|Sample
 -----|-----|-----|-----|-----
 InstId|Instrument Id|yes|number|3
