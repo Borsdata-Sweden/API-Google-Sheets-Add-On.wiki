@@ -11,9 +11,8 @@ You can try to remove this and then the addon will ask again the next time you u
  
 > A known problem is if you are logged in on several google accounts.    
 > Please logout all of them. Then only login on the account you like to use for sheets.
- 
-If you have problem with a specific function. Try open a new sheet and see if the problem remain?   
-There may be problem with your current Sheet that needs to be fixed. 
+
+
 
 ## If addon stops working you can try Remove Security Access and give new Access.
 When addon is installed first time, you give permisson to access some security in Google.
@@ -29,15 +28,14 @@ This remove the security access you given to the addon.
 The addon will ask you again for new access the next time you use the addon. 
 You need to approve new access. This update the access to the plugin.
 
+## Some functions does not work?
+If you have problem with a specific function. Try open a new sheet and see if the problem remain?   
+There may be problem with your current Sheet that needs to be fixed. 
+Else try logout or reinstall then addon. (See top of page)
 
 
 
- 
 
-
-
-
- 
 
 
 # Recalculate of all formulas.
