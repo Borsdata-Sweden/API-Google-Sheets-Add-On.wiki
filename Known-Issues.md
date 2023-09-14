@@ -1,8 +1,8 @@
 
 # Börsdata Addon stops working
 
-Try this,
-After each step try the addon with a new sheet to see if this helps,
+Try this,   
+After each step - try the addon with a new sheet to see if this helps,
 
 1. Logout your google account. Login again. 
 2. Re-install the addon. Un-install and then Install Börsdata addon.
