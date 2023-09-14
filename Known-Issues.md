@@ -1,5 +1,44 @@
 
-# Known Issues
+# Addin stops working
+
+Try this,
+* Logout your google account. Login again. 
+* Re-install the addon. Un-install and then Install Börsdata addon.
+* When addon is installed first time, you give permisson to access some security in Google.
+You can try to remove this and then the addon will ask again the next time you use the addon. (See next)
+ 
+> A known problem is if you are logged in on several google accounts.    
+> Please logout all of them. Then only login on the account you like to use for sheets.
+ 
+If you have problem with a specific function. Try open a new sheet and see if the problem remain?   
+There may be problem with your current Sheet that needs to be fixed. 
+
+## If addon stops working you can try Remove Security Access and give new Access.
+When addon is installed first time, you give permisson to access some security in Google.
+You can try to remove this and then the addon will ask again the next time you use the addon. 
+
+1. Click on "Manage your google account". to goto https://myaccount.google.com/
+2. Security => Scrolldown to "Your connections to third-party apps and services".
+3. You should find "Börsdata API Connector" in apps list. Click on it.
+4. Click on "See details" button.
+5. Click on "Remove Access" button.
+
+This remove the security access you given to the addon. 
+The addon will ask you again for new access the next time you use the addon. 
+Then approve. This update the access to the plugin.
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+# Recalculate of all formulas.
 
 Adding a column or row or reopening a Google Sheet will force a recalculate of all formulas.  
 Google Sheets recalculates all formulas every time you reopen a spreadsheet or change the inputs of a function.  
