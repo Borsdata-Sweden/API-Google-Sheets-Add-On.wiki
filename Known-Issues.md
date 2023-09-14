@@ -29,8 +29,8 @@ The addon will ask you again for new access the next time you use the addon.
 You need to approve new access. This update the access to the plugin.
 
 ## Some functions does not work?
-If you have problem with a specific function. Try open a new sheet and see if the problem remain?   
-There may be problem with your current Sheet that needs to be fixed. 
+If you have problem with a specific function. Try open a new sheet and see if the problem remain?      
+There may be problem with your current Sheet that needs to be fixed.    
 Else try logout or reinstall then addon. (See top of page)
 
 
