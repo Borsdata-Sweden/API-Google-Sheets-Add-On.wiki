@@ -14,15 +14,16 @@ You can try to remove this and then the addon will ask again the next time you u
 
 
 
-## If addon stops working you can try Remove Security Access and give new Access.
-When addon is installed first time, you give permisson to access some security in Google.
-You can try to remove this and then the addon will ask again the next time you use the addon.
+## If addon stops working you can try Remove Security Access and give new Access. (Try this if nothing else works)
+When addon is installed first time, you give permission to access some security in Google.   
+You can to remove this permission to Addon and then the Addon will ask for permission again the next time you use the addon.   
+This updates your permission if Google made any changes.  
 
 1. Click on "Manage your google account". to goto https://myaccount.google.com/
 2. Security => Scrolldown to "Your connections to third-party apps and services".
 3. You should find "Börsdata API Connector" in apps list. Click on it.
 4. Click on "See details" button.
-5. Click on "Remove Access" button.
+5. In the window "Access that you’ve given to Börsdata API Connector" => Click on "Remove Access" button.
 
 This remove the security access you given to the addon. 
 The addon will ask you again for new access the next time you use the addon. 
@@ -32,10 +33,6 @@ You need to approve new access. This update the access to the plugin.
 If you have problem with a specific function. Try open a new sheet and see if the problem remain?      
 There may be problem with your current Sheet that needs to be fixed.    
 Else try logout or reinstall then addon. (See top of page)
-
-
-
-
 
 
 # Recalculate of all formulas.
@@ -69,6 +66,17 @@ This is by design.
 You cannot share a sheet with other users and give access to the API.
 [read more](Sharing-Sheet-with-other-users)
 
+# Why is my sheet so slow ?
+Google Sheets is running in browser. The browser is not a good place to make alot of processing of data so google built the system to process all data in the google cloud.
+When you run a formula the calculation is not processed on your local computer, but sent to Google Cloud then then back to your browser.
+The same happens when our addon calls our API to get data. Your browser sends request to Google Cloud and then Google Cloud sends request to Börsdata API that sends data to Google Cloud that process the data and then back to your browser.
+This roundtrip takes time. Google Cloud can be slow. Börsdata API can be slow. Your computer, browser can be slow. There is many bottlenecks.    
+BROWSER => GOOGLE CLOUD => BÖRSDATA API => GOOGLE CLOUD => BROWSER.  
+
+> Excel pluging is faster because Excel plugin calls API directly to get data. 
+
+
+ 
 
 
 
