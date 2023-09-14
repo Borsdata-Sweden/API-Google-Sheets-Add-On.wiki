@@ -17,7 +17,7 @@ There may be problem with your current Sheet that needs to be fixed.
 
 ## If addon stops working you can try Remove Security Access and give new Access.
 When addon is installed first time, you give permisson to access some security in Google.
-You can try to remove this and then the addon will ask again the next time you use the addon. 
+You can try to remove this and then the addon will ask again the next time you use the addon.
 
 1. Click on "Manage your google account". to goto https://myaccount.google.com/
 2. Security => Scrolldown to "Your connections to third-party apps and services".
@@ -27,7 +27,7 @@ You can try to remove this and then the addon will ask again the next time you u
 
 This remove the security access you given to the addon. 
 The addon will ask you again for new access the next time you use the addon. 
-Then approve. This update the access to the plugin.
+You need to approve new access. This update the access to the plugin.
 
 
 
