@@ -1,10 +1,12 @@
 
-# Addin stops working
+# Börsdata Addon stops working
 
 Try this,
-* Logout your google account. Login again. 
-* Re-install the addon. Un-install and then Install Börsdata addon.
-* When addon is installed first time, you give permisson to access some security in Google.
+After each step try the addon with a new sheet to see if this helps,
+
+1. Logout your google account. Login again. 
+2. Re-install the addon. Un-install and then Install Börsdata addon.
+3. When addon is installed first time, you give permisson to access some security in Google.
 You can try to remove this and then the addon will ask again the next time you use the addon. (See next)
  
 > A known problem is if you are logged in on several google accounts.    
