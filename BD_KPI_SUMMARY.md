@@ -8,6 +8,7 @@ Syntax|Description|Required|Type|Sample
 InstId|Instrument Id|yes|number|3
 ReportType|What report data is used for kpi calculation."year", "r12", "quarter"|yes|String|"year"
 Fixed|Return Fixed number of history data.|no|number|1 to 100
+Original|Return original report currency, 0=default |no|number|0,1 
 
 ### Sample Nordic
 ```
